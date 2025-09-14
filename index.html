@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MCQ Quiz</title>
+  <style>
+    body { font-family: Arial; margin: 40px; }
+    .question { font-weight: bold; margin-bottom: 10px; }
+    .options label { display: block; margin: 5px 0; }
+    button { margin-top: 15px; padding: 8px 15px; }
+  </style>
+</head>
+<body>
+  <h2>Simple MCQ Quiz</h2>
+  <div class="quiz">
+    <div class="question">1. What is dudu dudu favorite colour?</div>
+    <div class="options">
+      <label><input type="radio" name="q1" value="blue"> blue</label>
+      <label><input type="radio" name="q1" value="pink"> pink</label>
+      <label><input type="radio" name="q1" value="yellow"> yellow</label>
+    </div>
+  </div>
+
+  <button onclick="checkAnswer()">Submit</button>
+
+  <p id="result"></p>
+
+  <script>
+    function checkAnswer() {
+      let answer = document.querySelector('input[name="q1"]:checked');
+      if(answer) {
+        if(answer.value === "blue") {
+          document.getElementById("result").innerText = "✅ Correct!";
+        } else {
+          document.getElementById("result").innerText = "❌ Wrong Answer!";
+        }
+      } else {
+        alert("Please select an option!");
+      }
+    }
+    </script>
+    <div class="question">2. How much duudu loves bubu?</div>
+    <div class="options">
+      <label><input type="radio" name="q1" value="little"> little</label>
+      <label><input type="radio" name="q1" value="very muchhh"> very muchhh</label>
+      <label><input type="radio" name="q1" value="infinity"> infinity</label>
+    </div>
+  </div>
+
+  <button onclick="checkAnswer()">Submit</button>
+
+  <p id="result"></p>
+
+  <script>
+    function checkAnswer() {
+      let answer = document.querySelector('input[name="q1"]:checked');
+      if(answer) {
+        if(answer.value === "infinity") {
+          document.getElementById("result").innerText = "✅ Correct!";
+        } else {
+          document.getElementById("result").innerText = "❌ Wrong Answer!";
+        }
+      } else {
+        alert("Please select an option!");
+      }
+    }
+    </script>
+</body>
+</html>
